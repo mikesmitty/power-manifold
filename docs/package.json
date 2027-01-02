@@ -11,7 +11,7 @@
     "sync": "node scripts/sync-firmware-docs.mjs"
   },
   "dependencies": {
-    "@astrojs/starlight": "^0.42.0",
+    "@astrojs/starlight": "^0.43.0",
     "@readme/openapi-parser": "^10.0.0",
     "astro": "^7.2.10",
     "improv-wifi-sdk": "^1.4.1",
